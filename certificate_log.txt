@@ -1,0 +1,141 @@
+[2025-08-15 22:32:13] Starting certificate generation process
+
+[2025-08-15 22:34:47] Starting certificate generation process
+[2025-08-15 22:39:34] Starting certificate generation process
+[2025-08-15 22:40:37] Starting certificate generation process
+[2025-08-15 22:40:37] Error generating certificate for John Doe: [Errno 2] No such file or directory: 'certificate_template.png'
+[2025-08-15 22:40:37] Error generating certificate for Jane Smith: [Errno 2] No such file or directory: 'certificate_template.png'
+[2025-08-15 22:40:37] Error generating certificate for Robert Johnson: [Errno 2] No such file or directory: 'certificate_template.png'
+[2025-08-15 22:40:37] Error generating certificate for Emily Davis: [Errno 2] No such file or directory: 'certificate_template.png'
+[2025-08-15 22:40:37] Error generating certificate for Michael Brown: [Errno 2] No such file or directory: 'certificate_template.png'
+[2025-08-15 22:40:37] Error generating certificate for Sarah Wilson: [Errno 2] No such file or directory: 'certificate_template.png'
+[2025-08-15 22:40:37] Error generating certificate for David Lee: [Errno 2] No such file or directory: 'certificate_template.png'
+[2025-08-15 22:40:37] Error generating certificate for Jennifer Taylor: [Errno 2] No such file or directory: 'certificate_template.png'
+[2025-08-15 22:40:37] Error generating certificate for Christopher Martin: [Errno 2] No such file or directory: 'certificate_template.png'
+[2025-08-15 22:40:37] Error generating certificate for Jessica Anderson: [Errno 2] No such file or directory: 'certificate_template.png'
+[2025-08-15 22:40:37] Error generating certificate for maganti prasad: [Errno 2] No such file or directory: 'certificate_template.png'
+[2025-08-15 22:40:37] Process completed. Total: 11, Success: 0, Skipped: 11
+[2025-08-15 22:47:25] Starting certificate generation process
+[2025-08-15 22:50:08] Starting certificate generation process
+[2025-08-15 22:50:41] Starting certificate generation process
+[2025-08-15 22:50:44] Error sending email to john.doe@university.edu: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2446cadf96fsm18380825ad.41 - gsmtp')
+[2025-08-15 22:50:46] Error sending email to jane.smith@college.org: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2446d53a8eesm18057995ad.111 - gsmtp')
+[2025-08-15 22:50:49] Error sending email to robert.j@techinstitute.edu: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2446d5636bfsm18126605ad.144 - gsmtp')
+[2025-08-15 22:50:52] Error sending email to emily.davis@example.net: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2446d53b22fsm18206105ad.112 - gsmtp')
+[2025-08-15 22:50:54] Error sending email to michael.b@school.edu: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-76e45289d80sm1549663b3a.26 - gsmtp')
+[2025-08-15 22:50:57] Error sending email to sarah.wilson@uni.edu: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-b472d7944e6sm1709705a12.54 - gsmtp')
+[2025-08-15 22:50:59] Error sending email to david.lee@college.edu: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2446cade219sm18323835ad.37 - gsmtp')
+[2025-08-15 22:51:02] Error sending email to jennifer.t@institute.edu: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2446cb09b79sm18432325ad.60 - gsmtp')
+[2025-08-15 22:51:04] Error sending email to chris.martin@school.org: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2446cb0f329sm18391185ad.70 - gsmtp')
+[2025-08-15 22:51:07] Error sending email to jessica.a@university.edu: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-323311913b3sm4749973a91.31 - gsmtp')
+[2025-08-15 22:51:09] Error sending email to prasadmaganti054@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2446d55035fsm17903055ad.132 - gsmtp')
+[2025-08-15 22:51:09] Process completed. Total: 11, Success: 0, Skipped: 11
+[2025-08-15 22:58:08] Starting certificate generation process
+[2025-08-15 22:58:10] Error sending email to john.doe@university.edu: Connection unexpectedly closed: [WinError 10054] An existing connection was forcibly closed by the remote host
+[2025-08-15 22:58:14] Error sending email to jane.smith@college.org: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-76e452663f0sm1523761b3a.21 - gsmtp')
+[2025-08-15 22:58:18] Error sending email to robert.j@techinstitute.edu: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-32344f112bdsm530053a91.8 - gsmtp')
+[2025-08-15 22:58:21] Error sending email to emily.davis@example.net: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-b472d79a24dsm1708892a12.58 - gsmtp')
+[2025-08-15 22:58:25] Error sending email to michael.b@school.edu: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-76e4558ce3dsm1502652b3a.101 - gsmtp')
+[2025-08-15 22:58:28] Error sending email to sarah.wilson@uni.edu: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-76e45566fafsm1536853b3a.73 - gsmtp')
+[2025-08-15 22:58:31] Error sending email to david.lee@college.edu: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-b472d5dcc71sm1737367a12.16 - gsmtp')
+[2025-08-15 22:58:35] Error sending email to jennifer.t@institute.edu: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-32343962afdsm1685648a91.6 - gsmtp')
+[2025-08-15 22:58:39] Error sending email to chris.martin@school.org: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-b472d794a4fsm1748194a12.57 - gsmtp')
+[2025-08-15 22:58:43] Error sending email to jessica.a@university.edu: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-76e45292c86sm1538494b3a.48 - gsmtp')
+[2025-08-15 22:58:46] Error sending email to prasadmaganti054@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-b472d794a39sm1739240a12.53 - gsmtp')
+[2025-08-15 22:58:46] Process completed. Total: 11, Success: 0, Skipped: 11
+[2025-08-15 23:16:54] Starting certificate processing
+[2025-08-15 23:16:59] Authentication failed - please verify your credentials
+[2025-08-15 23:18:07] Starting certificate processing
+[2025-08-15 23:18:10] Authentication failed - please verify your credentials
+[2025-08-15 23:18:15] Authentication failed - please verify your credentials
+[2025-08-15 23:18:19] Authentication failed - please verify your credentials
+[2025-08-15 23:18:23] Authentication failed - please verify your credentials
+[2025-08-15 23:18:27] Authentication failed - please verify your credentials
+[2025-08-15 23:18:31] Authentication failed - please verify your credentials
+[2025-08-15 23:18:34] Authentication failed - please verify your credentials
+[2025-08-15 23:18:37] Authentication failed - please verify your credentials
+[2025-08-15 23:18:40] Authentication failed - please verify your credentials
+[2025-08-15 23:18:44] Authentication failed - please verify your credentials
+[2025-08-15 23:18:47] Authentication failed - please verify your credentials
+[2025-08-15 23:18:47] 
+=== SUMMARY ===
+[2025-08-15 23:18:47] Successful: 0
+[2025-08-15 23:18:47] Failed: 11
+[2025-08-15 23:18:47] Certificates saved in 'certificates' folder
+[2025-08-15 23:47:34] Starting certificate generation system
+[2025-08-15 23:48:45] Testing email connection...
+[2025-08-15 23:48:53] ERROR: Could not connect to Gmail. Please verify:
+[2025-08-15 23:48:53] - 2-Step Verification is enabled
+[2025-08-15 23:48:53] - You generated a NEW app password
+[2025-08-15 23:48:53] - Your network isn't blocking ports 587 or 465
+[2025-08-15 23:49:04] Starting certificate generation system
+[2025-08-15 23:49:28] Testing email connection...
+[2025-08-15 23:49:45] ERROR: Could not connect to Gmail. Please verify:
+[2025-08-15 23:49:45] - 2-Step Verification is enabled
+[2025-08-15 23:49:45] - You generated a NEW app password
+[2025-08-15 23:49:45] - Your network isn't blocking ports 587 or 465
+[2025-08-16 00:00:59] Certificate generation system started
+[2025-08-16 00:18:14] Certificate generation system started
+[2025-08-16 00:21:51] Testing email connection...
+[2025-08-16 00:21:54] Connected to smtp.gmail.com:587
+[2025-08-16 00:22:00] Sent certificate to John Doe at john.doe@university.edu
+[2025-08-16 00:22:05] Sent certificate to Jane Smith at jane.smith@college.org
+[2025-08-16 00:22:10] Sent certificate to Robert Johnson at robert.j@techinstitute.edu
+[2025-08-16 00:22:14] Sent certificate to Emily Davis at emily.davis@example.net
+[2025-08-16 00:22:19] Sent certificate to Michael Brown at michael.b@school.edu
+[2025-08-16 00:22:24] Sent certificate to Sarah Wilson at sarah.wilson@uni.edu
+[2025-08-16 00:22:28] Sent certificate to David Lee at david.lee@college.edu
+[2025-08-16 00:22:33] Sent certificate to Jennifer Taylor at jennifer.t@institute.edu
+[2025-08-16 00:22:38] Sent certificate to Christopher Martin at chris.martin@school.org
+[2025-08-16 00:22:44] Sent certificate to Jessica Anderson at jessica.a@university.edu
+[2025-08-16 00:22:49] Sent certificate to maganti prasad at prasadmaganti054@gmail.com
+[2025-08-16 00:22:49] 
+=== RESULTS ===
+[2025-08-16 00:22:49] Certificates generated: 11
+[2025-08-16 00:22:49] Successfully sent: 11
+[2025-08-16 00:22:49] Failed: 0
+[2025-08-16 00:22:49] Certificates saved in: C:\Users\MAGANTI PRASAD\OneDrive\Attachments\Desktop\ct_2\certificates
+[2025-08-16 00:29:35] Certificate generation system started
+[2025-08-16 00:30:19] Testing email connection...
+[2025-08-16 00:30:21] Connected to smtp.gmail.com:587
+[2025-08-16 00:30:26] Sent certificate to John Doe at john.doe@university.edu
+[2025-08-16 00:30:31] Sent certificate to Jane Smith at jane.smith@college.org
+[2025-08-16 00:30:36] Sent certificate to Robert Johnson at robert.j@techinstitute.edu
+[2025-08-16 00:30:40] Sent certificate to Emily Davis at emily.davis@example.net
+[2025-08-16 00:30:45] Sent certificate to Michael Brown at michael.b@school.edu
+[2025-08-16 00:30:50] Sent certificate to Sarah Wilson at sarah.wilson@uni.edu
+[2025-08-16 00:30:54] Sent certificate to David Lee at david.lee@college.edu
+[2025-08-16 00:30:59] Sent certificate to Jennifer Taylor at jennifer.t@institute.edu
+[2025-08-16 00:31:04] Sent certificate to Christopher Martin at chris.martin@school.org
+[2025-08-16 00:31:08] Sent certificate to Jessica Anderson at jessica.a@university.edu
+[2025-08-16 00:31:12] Sent certificate to maganti prasad at prasadmaganti054@gmail.com
+[2025-08-16 00:31:17] Sent certificate to karthik at karthikchowdaryk555@gmail.com
+[2025-08-16 00:31:17] 
+=== RESULTS ===
+[2025-08-16 00:31:17] Certificates generated: 12
+[2025-08-16 00:31:17] Successfully sent: 12
+[2025-08-16 00:31:17] Failed: 0
+[2025-08-16 00:31:17] Certificates saved in: C:\Users\MAGANTI PRASAD\OneDrive\Attachments\Desktop\ct_2\certificates
+[2025-08-16 00:42:36] Certificate generation system started
+[2025-08-16 00:43:12] Testing email connection...
+[2025-08-16 00:43:15] Connected to smtp.gmail.com:587
+[2025-08-16 00:43:15] Skipping incomplete record: maganti prasad
+[2025-08-16 00:43:15] Skipping incomplete record: karthik
+[2025-08-16 00:43:15] 
+=== RESULTS ===
+[2025-08-16 00:43:15] Certificates generated: 2
+[2025-08-16 00:43:15] Successfully sent: 0
+[2025-08-16 00:43:15] Failed: 2
+[2025-08-16 00:43:15] Certificates saved in: C:\Users\MAGANTI PRASAD\OneDrive\Attachments\Desktop\ct_2\certificates
+[2025-08-16 10:14:19] Certificate generation system started
+[2025-08-16 10:15:00] Testing email connection...
+[2025-08-16 10:15:04] Connected to smtp.gmail.com:587
+[2025-08-16 10:15:04] Skipping incomplete record: maganti prasad
+[2025-08-16 10:15:04] Skipping incomplete record: karthik
+[2025-08-16 10:15:04] Skipping incomplete record: AYYANKI THANUSHA
+[2025-08-16 10:15:04] 
+=== RESULTS ===
+[2025-08-16 10:15:04] Certificates generated: 3
+[2025-08-16 10:15:04] Successfully sent: 0
+[2025-08-16 10:15:04] Failed: 3
+[2025-08-16 10:15:04] Certificates saved in: C:\Users\MAGANTI PRASAD\OneDrive\Attachments\Desktop\ct_2\certificates
